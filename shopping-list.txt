@@ -1,3 +1,5 @@
 eggs
 pasta
 honey
+chocolate
+ketchup
