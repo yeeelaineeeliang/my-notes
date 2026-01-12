@@ -3,3 +3,5 @@ His name is Henry.
 Henry loves to wear orange outfits.
 One day he mets a new friend, Banana.
 Banana thought it was Orange.
+first try git reset soft at step 8.
+second try git reset soft at step 8.
