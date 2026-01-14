@@ -1,2 +1,3 @@
 initial version
 new feature added
+screen lagging problem fixed
